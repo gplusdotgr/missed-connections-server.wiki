@@ -1,0 +1,1 @@
+- currently harmonizing responses (two libraries: Boom and express-validator) according to the JSONAPI spec. 
